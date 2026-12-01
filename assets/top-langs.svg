@@ -15,8 +15,8 @@
         <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
       </mask>
       <g mask="url(#rect-mask)">
-      <rect x="0.00" y="0" width="238.58" height="8" fill="#555555"/>
-      <rect x="238.58" y="0" width="4.78" height="8" fill="#f34b7d"/>
+      <rect x="0.00" y="0" width="238.57" height="8" fill="#555555"/>
+      <rect x="238.57" y="0" width="4.78" height="8" fill="#f34b7d"/>
       <rect x="243.35" y="0" width="1.62" height="8" fill="#6E4C13"/>
       <rect x="244.97" y="0" width="1.42" height="8" fill="#3572A5"/>
       <rect x="246.39" y="0" width="0.98" height="8" fill="#89e051"/>
