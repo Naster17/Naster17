@@ -16,7 +16,7 @@
       </mask>
       <g mask="url(#rect-mask)">
       <rect x="0.00" y="0" width="237.95" height="8" fill="#555555"/>
-      <rect x="237.95" y="0" width="5.26" height="8" fill="#f34b7d"/>
+      <rect x="237.95" y="0" width="5.27" height="8" fill="#f34b7d"/>
       <rect x="243.21" y="0" width="1.62" height="8" fill="#6E4C13"/>
       <rect x="244.83" y="0" width="1.48" height="8" fill="#3572A5"/>
       <rect x="246.31" y="0" width="0.98" height="8" fill="#89e051"/>
@@ -32,7 +32,7 @@
       </g>
       <g transform="translate(0, 25)">
         <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
-        <text x="15" y="10" class="lang-name">C++ 2.10%</text>
+        <text x="15" y="10" class="lang-name">C++ 2.11%</text>
       </g>
       <g transform="translate(0, 50)">
         <circle cx="5" cy="6" r="5" fill="#6E4C13"/>
